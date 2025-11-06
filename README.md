@@ -1,0 +1,2 @@
+# RPGMakerPluginMaterial
+個人ゲームサークルLoad of GameのRPGツクールプラグイン素材
